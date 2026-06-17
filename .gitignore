@@ -1,0 +1,47 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables / secrets
+.env
+
+# Database files (if you ever use SQLite)
+*.db
+*.sqlite
+*.sqlite3
+
+# PostgreSQL dumps/backups
+*.sql
+*.dump
+*.backup
+
+# Node / React
+node_modules/
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# TensorFlow / ML caches
+.cache/
+models/
+checkpoints/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Temporary files
+temp/
+tmp/
